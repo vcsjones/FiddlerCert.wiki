@@ -15,7 +15,7 @@ Release notes and downloads are always available on GitHub for preview prior to 
 
 **Q:** What information is included in the update check?
 <br>
-**A:** A user agent value of `vcsjones/FiddlerCert` is included as required by GitHub. No telemetry of Fiddler Cert Inspector itself is included, nor is its usage information. Other information that you may consider sensitive such as your IP address will be indirectly included.
+**A:** A user agent value of `vcsjones/FiddlerCert` is included as required by GitHub. No telemetry of Fiddler Cert Inspector itself is included, nor is and user information. Other information that you may consider sensitive such as your IP address will be indirectly included.
 
 **Q:** What information is stored by GitHub?
 <br>
