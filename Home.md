@@ -1,1 +1,1 @@
-[Automatic Update Checks](Automatic Update Checks)
+[Automatic Update Checks](Automatic-Update-Checks)
