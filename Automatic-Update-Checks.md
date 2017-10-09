@@ -20,3 +20,7 @@ Release notes and downloads are always available on GitHub for preview prior to 
 **Q:** What information is stored by GitHub?
 <br>
 **A:** Please refer to [GitHub](https://help.github.com/articles/github-terms-of-service/) for more information on their privacy and information storage.
+
+**Q:** How do I change the check for update setting?
+<br>
+**A:** Click the "Certificates" Inspector in Fiddler, then the gear icon in the upper-right corner on the tab. You do not need to restart Fiddler for the changes to take effect. If you are enabling check for updates, it will immediately result in an update check being performed when the setting is enabled.
